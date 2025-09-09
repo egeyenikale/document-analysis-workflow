@@ -1,0 +1,115 @@
+{
+  "slug": "document-analysis-workflow",
+  "title": "Document Analysis Workflow",
+  "category": "dotnet-api",
+  "difficulty": "large",
+  "period": "2025-Q4",
+  "estimatedCommits": 16,
+  "description": "File upload and analysis workflow tracking application.",
+  "features": [
+    "File upload",
+    "Analysis creation",
+    "Step management",
+    "Status refresh",
+    "Duration calculation",
+    "Result download"
+  ],
+  "commits": [
+    {
+      "number": 1,
+      "type": "chore",
+      "title": "initialize project structure",
+      "commitMessage": "chore: initialize project structure"
+    },
+    {
+      "number": 2,
+      "type": "feat",
+      "title": "add core domain model",
+      "commitMessage": "feat: add core domain model"
+    },
+    {
+      "number": 3,
+      "type": "feat",
+      "title": "configure persistence or state layer",
+      "commitMessage": "feat: configure persistence or state layer"
+    },
+    {
+      "number": 4,
+      "type": "feat",
+      "title": "implement main workflow",
+      "commitMessage": "feat: implement main workflow"
+    },
+    {
+      "number": 5,
+      "type": "feat",
+      "title": "add public interface",
+      "commitMessage": "feat: add public interface"
+    },
+    {
+      "number": 6,
+      "type": "test",
+      "title": "add automated coverage",
+      "commitMessage": "test: add automated coverage"
+    },
+    {
+      "number": 7,
+      "type": "docs",
+      "title": "add installation and usage documentation",
+      "commitMessage": "docs: add installation and usage documentation"
+    },
+    {
+      "number": 8,
+      "type": "ci",
+      "title": "add build and test workflow",
+      "commitMessage": "ci: add build and test workflow"
+    },
+    {
+      "number": 9,
+      "type": "feat",
+      "title": "add validation rules for step management",
+      "commitMessage": "feat: add validation rules for step management"
+    },
+    {
+      "number": 10,
+      "type": "feat",
+      "title": "add reporting view for status refresh",
+      "commitMessage": "feat: add reporting view for status refresh"
+    },
+    {
+      "number": 11,
+      "type": "feat",
+      "title": "add export or integration support for duration calculation",
+      "commitMessage": "feat: add export or integration support for duration calculation"
+    },
+    {
+      "number": 12,
+      "type": "refactor",
+      "title": "improve service boundaries for result download",
+      "commitMessage": "refactor: improve service boundaries for result download"
+    },
+    {
+      "number": 13,
+      "type": "fix",
+      "title": "handle edge cases for file upload",
+      "commitMessage": "fix: handle edge cases for file upload"
+    },
+    {
+      "number": 14,
+      "type": "perf",
+      "title": "improve query or request performance for analysis creation",
+      "commitMessage": "perf: improve query or request performance for analysis creation"
+    },
+    {
+      "number": 15,
+      "type": "test",
+      "title": "add integration tests for step management",
+      "commitMessage": "test: add integration tests for step management"
+    },
+    {
+      "number": 16,
+      "type": "docs",
+      "title": "document architecture decisions for status refresh",
+      "commitMessage": "docs: document architecture decisions for status refresh"
+    }
+  ]
+}
