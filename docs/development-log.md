@@ -44,3 +44,7 @@ feat: add reporting view for status refresh
 
 feat: add export or integration support for duration calculation
 
+## 2025-11-19 - Stage 12
+
+refactor: improve service boundaries for result download
+
