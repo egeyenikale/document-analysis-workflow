@@ -68,3 +68,8 @@ export const stage14 = {
   "date": "2025-11-19",
   "message": "perf: improve query or request performance for analysis creation"
 };
+
+export const stage15 = {
+  "date": "2025-11-19",
+  "message": "test: add integration tests for step management"
+};

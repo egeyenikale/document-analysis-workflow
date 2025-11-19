@@ -56,3 +56,7 @@ fix: handle edge cases for file upload
 
 perf: improve query or request performance for analysis creation
 
+## 2025-11-19 - Stage 15
+
+test: add integration tests for step management
+
