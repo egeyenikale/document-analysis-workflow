@@ -73,3 +73,8 @@ export const stage15 = {
   "date": "2025-11-19",
   "message": "test: add integration tests for step management"
 };
+
+export const stage16 = {
+  "date": "2025-11-21",
+  "message": "docs: document architecture decisions for status refresh"
+};

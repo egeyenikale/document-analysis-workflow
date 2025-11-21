@@ -60,3 +60,7 @@ perf: improve query or request performance for analysis creation
 
 test: add integration tests for step management
 
+## 2025-11-21 - Stage 16
+
+docs: document architecture decisions for status refresh
+
